@@ -1,0 +1,25 @@
+question,expected_source,answerable,expected_keywords
+How long do I have to return an item?,returns_policy.md,true,30 days;delivery
+Can I return a personalized item?,returns_policy.md,true,personalized;cannot be returned
+How do I start a return?,returns_policy.md,true,order history;return label
+What should I do if an item arrives damaged?,returns_policy.md,true,damaged;photo
+Is return shipping always free?,returns_policy.md,true,return shipping;deducted
+How long does standard shipping take?,shipping_policy.md,true,3 to 5 business days
+Do you offer expedited shipping?,shipping_policy.md,true,expedited;1 to 2 business days
+Do you ship internationally?,shipping_policy.md,true,does not currently ship internationally
+Where do I find tracking?,shipping_policy.md,true,tracking link;confirmation email
+What happens if delivery is delayed?,shipping_policy.md,true,3 business days late;support
+Can I cancel my order after it ships?,cancellation_policy.md,true,shipped;cannot be canceled
+When can I cancel an order?,cancellation_policy.md,true,Pending;Processing
+Can I update my address after placing an order?,cancellation_policy.md,true,address;fulfillment
+What should I do if I placed a duplicate order?,cancellation_policy.md,true,duplicate;cancel
+What payment methods do you accept?,payment_policy.md,true,credit cards;PayPal;gift cards
+Can I pay with cryptocurrency?,payment_policy.md,true,Cryptocurrency;not accepted
+What happens if payment authorization fails?,payment_policy.md,true,authorization fails;not submitted
+How long do refunds take?,payment_policy.md,true,5 to 10 business days
+How do I reset my password?,account_help.md,true,Forgot Password;30 minutes
+Can guest checkout orders be managed online?,account_help.md,true,guest checkout;create an account
+Do you price match competitors?,unknown,false,price match
+Can I schedule veterinary appointments?,unknown,false,veterinary
+Do you offer same-day drone delivery?,unknown,false,drone
+Can I buy wholesale inventory through support?,unknown,false,wholesale
